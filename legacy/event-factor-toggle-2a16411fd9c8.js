@@ -1,0 +1,1 @@
+function o(a){let{skill:t,availableSources:r,displayCategory:n}=a;return!!t.factorInheritable&&(t.rarity==="normal"||t.rarity==="green")&&n!=="traineeOwned"&&!r.some(e=>e.type==="support"&&e.sourceType==="hint")&&r.some(e=>e.type==="traineeEvent"||e.type==="support"&&e.sourceType==="event")}export{o as canToggleEventFactor};

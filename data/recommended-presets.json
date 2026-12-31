@@ -1,0 +1,3544 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-11T10:21:52.006Z",
+  "presets": [
+    {
+      "id": "c6d542aa-025f-40dc-ab55-de97da3e6edd",
+      "raceEventId": "cm-2026-10",
+      "title": "アーモンドアイ",
+      "author": "管理者おすすめ",
+      "description": "",
+      "preset": {
+        "id": "20c0c4f9-ca0f-4264-be31-e422709bc02d",
+        "name": "アイちゃん",
+        "states": {
+          "200011": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200012": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200014": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200021": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200022": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200024": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200031": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200032": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200034": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200041": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200042": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200052": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200061": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200062": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200064": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200072": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200082": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200091": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200092": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200101": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200102": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200111": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200112": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200121": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200122": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200131": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200132": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200141": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200142": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200151": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200152": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200154": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200161": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200162": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200164": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200171": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "200172": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200174": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200181": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200182": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200184": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200191": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200192": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200194": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200201": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200202": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200204": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200211": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200212": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200221": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200222": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200231": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200232": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200241": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200242": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200251": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200252": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200261": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200262": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200271": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200272": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200281": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200282": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200291": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200292": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200301": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200302": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200331": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200332": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200341": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200342": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200352": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200361": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200362": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200371": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200372": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200382": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200431": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200432": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200441": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200442": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200451": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200452": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200461": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200462": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200471": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200472": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200481": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200482": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200491": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200492": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200501": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200502": {
+            "enabled": false,
+            "hintLevel": 1,
+            "eventSkillMode": "off"
+          },
+          "200511": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200512": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200531": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200532": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200541": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200542": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200551": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200552": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200561": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200562": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200571": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200572": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200581": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200582": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200591": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200592": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200601": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200602": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200611": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200612": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200621": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200622": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200631": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200632": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200641": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200642": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200651": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200652": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200662": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200671": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200672": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200681": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200682": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200691": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200692": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200701": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200702": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200711": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200712": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200721": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200722": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "200731": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200732": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200741": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200742": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200751": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200752": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200761": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200762": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200771": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200781": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200791": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200801": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200811": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200821": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200831": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200841": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200851": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200861": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200871": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200881": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200891": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200901": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200911": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200921": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200931": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "200941": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "200951": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200952": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200961": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200962": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200963": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200971": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200972": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200973": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200981": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200982": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200991": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "200992": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201001": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201002": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201011": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201012": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201021": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201022": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201031": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201032": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201033": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201041": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201042": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201043": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201052": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201061": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201062": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201072": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201082": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201091": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201092": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201101": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201102": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201103": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201111": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201112": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201113": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201121": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201122": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201131": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201132": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201141": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201142": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201151": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201152": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201161": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201162": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201171": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201172": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201173": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201181": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201182": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201183": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201191": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201192": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201201": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201202": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201211": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201212": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201221": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201222": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201231": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201232": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201241": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201242": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201243": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201251": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201252": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201253": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201261": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201262": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201271": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201272": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201281": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201282": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201291": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201292": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201302": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201311": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201312": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201313": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201321": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201322": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201323": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201331": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201332": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201341": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201342": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201352": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201361": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201362": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201371": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201372": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201382": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201383": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201391": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201392": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201393": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201401": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201402": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201411": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201412": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201421": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201422": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201431": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201432": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201441": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201442": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201451": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201452": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201453": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201461": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201462": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201463": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201471": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201472": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201481": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201482": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201491": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201492": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201501": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201502": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201511": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201512": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201521": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201522": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201531": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201532": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201541": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201542": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201551": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201552": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201561": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201562": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201571": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201581": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201582": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201591": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201592": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201601": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201602": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201611": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201612": {
+            "enabled": true,
+            "hintLevel": 2
+          },
+          "201621": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201631": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201632": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "201641": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "201651": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201652": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "201661": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201662": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201671": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201672": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201681": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201682": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "201691": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201692": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201701": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "201702": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "201901": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "201902": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202001": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202002": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202011": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202012": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202021": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202022": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202031": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202032": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202041": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202042": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202061": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202072": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202082": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202091": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "202092": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202101": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202102": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202111": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202112": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202121": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202122": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202131": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202132": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202151": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202152": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202161": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202171": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202172": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202191": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202192": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202201": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202202": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202211": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202212": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202221": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202222": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202231": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202232": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202241": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202242": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202251": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202252": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202254": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202261": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202262": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202271": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202272": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202281": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202282": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202291": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202292": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202301": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202302": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202311": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202312": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202321": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202322": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202331": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202332": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202341": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202342": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202343": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202352": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202361": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202362": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202371": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202372": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202382": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202391": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202392": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202401": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202402": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202411": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202412": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202421": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202422": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202431": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202432": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202441": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202442": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202451": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202452": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202461": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202462": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202471": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202472": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202481": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202482": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202491": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202492": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "202501": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202502": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202521": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202522": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202531": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202532": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202541": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202542": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202551": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202552": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202561": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202562": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202581": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202582": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202591": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202592": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202601": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "202602": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202611": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202612": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202621": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202622": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202641": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202642": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202651": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202652": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202661": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202662": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202671": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202672": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202681": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202682": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202691": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202692": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202701": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202702": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202711": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202712": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202721": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202722": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202731": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202732": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202734": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202741": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202742": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202751": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202752": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202761": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202762": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202771": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202772": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "202791": {
+            "enabled": true,
+            "hintLevel": 1
+          },
+          "202792": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "202801": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202802": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202811": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202812": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202821": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202822": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202831": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202832": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202841": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202842": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202851": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202852": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202861": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202862": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202871": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202872": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202881": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202882": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202891": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202892": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202901": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202902": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202912": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202921": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202922": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202931": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202932": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202942": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202951": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202952": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202961": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202962": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202971": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202972": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202981": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202982": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "202991": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "202992": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203001": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203002": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203011": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203012": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203021": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203022": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203031": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203032": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203041": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203042": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203052": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203061": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203082": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203091": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203092": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203093": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203101": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203102": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203103": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203111": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203112": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203121": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203122": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203131": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203132": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203141": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203142": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203151": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203152": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203161": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203162": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203171": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203172": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203181": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203182": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203201": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "203202": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203212": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203221": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203222": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203231": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203232": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203241": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203242": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203251": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203252": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203262": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203272": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203301": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "203302": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203311": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203312": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203321": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203322": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203331": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203332": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203341": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203342": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203352": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203361": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203362": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203371": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203372": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203382": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203391": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203392": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203401": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "203402": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203411": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203412": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203421": {
+            "enabled": true,
+            "hintLevel": 1
+          },
+          "203422": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203431": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203432": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203441": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203442": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203452": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203461": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203462": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203471": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203472": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203481": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203482": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203491": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203492": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203501": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203502": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203511": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203512": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203522": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203532": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203541": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203542": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203552": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203561": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203562": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203571": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203572": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203582": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203591": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203592": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203601": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203602": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203611": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203612": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203621": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203622": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203631": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "203632": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203641": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "203642": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203651": {
+            "enabled": true,
+            "hintLevel": 1
+          },
+          "203652": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203661": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203662": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203671": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203672": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203681": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203682": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203701": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "203702": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203711": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203712": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203721": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203731": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "203732": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203741": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203742": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203751": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203752": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203761": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203762": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203772": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203781": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203791": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203792": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203801": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203802": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203812": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203822": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203831": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203832": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203841": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203842": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203851": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203852": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203861": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203862": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "203871": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203872": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203881": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203882": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203892": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203902": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203911": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203912": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203922": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203931": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203932": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203941": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203942": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203951": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203952": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "203961": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203962": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203972": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203981": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203982": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "203991": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "203992": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204001": {
+            "enabled": true,
+            "hintLevel": 2
+          },
+          "204002": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204012": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204021": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204022": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204031": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "204032": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204041": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "204042": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204052": {
+            "enabled": true,
+            "hintLevel": 5,
+            "eventSkillMode": "factor"
+          },
+          "204061": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204062": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204072": {
+            "enabled": true,
+            "hintLevel": 5,
+            "eventSkillMode": "factor"
+          },
+          "204081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204082": {
+            "enabled": true,
+            "hintLevel": 5,
+            "eventSkillMode": "factor"
+          },
+          "204092": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204101": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204102": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204111": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204112": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204121": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204122": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204131": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204132": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204141": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204142": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204151": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204152": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204161": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204162": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204171": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204172": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204181": {
+            "enabled": true,
+            "hintLevel": 2
+          },
+          "204182": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204191": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204192": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204202": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204211": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "204212": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "204222": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204232": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204233": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204242": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204243": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204262": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "204271": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204272": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204282": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204292": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204293": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204301": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204302": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204311": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204312": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204322": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204331": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204332": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204342": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204352": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204362": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204372": {
+            "enabled": true,
+            "hintLevel": 5,
+            "eventSkillMode": "factor"
+          },
+          "204381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204382": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204391": {
+            "enabled": false,
+            "hintLevel": 2
+          },
+          "204392": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204412": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204431": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204432": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204442": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204452": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204462": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204472": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204481": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204482": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204492": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204501": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204502": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204511": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204512": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204521": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204522": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204531": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204532": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204541": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204542": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204552": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204562": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204571": {
+            "enabled": true,
+            "hintLevel": 2
+          },
+          "204572": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204622": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204632": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204642": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204661": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204662": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204671": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204672": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204682": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204691": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204692": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204701": {
+            "enabled": true,
+            "hintLevel": 2
+          },
+          "204702": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "204711": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204712": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204721": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "204722": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "204792": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210011": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210012": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210021": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210022": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "210031": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210032": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "210041": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210042": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "210051": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210052": {
+            "enabled": false,
+            "hintLevel": 5,
+            "eventSkillMode": "off"
+          },
+          "210061": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210062": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "210071": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210072": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "210081": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210082": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210091": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210101": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210111": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "210121": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "210131": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210141": {
+            "enabled": false,
+            "hintLevel": 0,
+            "eventSkillMode": "off"
+          },
+          "210261": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210262": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210271": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210272": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "210281": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210282": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210291": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210292": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210301": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210302": {
+            "enabled": false,
+            "hintLevel": 5
+          },
+          "210321": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210322": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210341": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210342": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210351": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210352": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210361": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210362": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210371": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210372": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210381": {
+            "enabled": false,
+            "hintLevel": 0
+          },
+          "210382": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "210391": {
+            "enabled": true,
+            "hintLevel": 0
+          },
+          "210392": {
+            "enabled": true,
+            "hintLevel": 5
+          },
+          "inheritance-unique-1": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "inheritance-unique-2": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "inheritance-unique-3": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "inheritance-unique-4": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "inheritance-unique-5": {
+            "enabled": true,
+            "hintLevel": 3
+          },
+          "inheritance-unique-6": {
+            "enabled": true,
+            "hintLevel": 3
+          }
+        },
+        "goldChoices": {
+          "support-30275-event-1313": "1282",
+          "support-30282-event-1331": "1308",
+          "support-30289-event-1350": "1330",
+          "support-30298-event-1374": "1363",
+          "support-30302-event-1384": "1373",
+          "support-30304-event-1390": "1382",
+          "support-30307-event-1396": "1389",
+          "support-30311-event-1408": "1404"
+        },
+        "knowledge": "kiremono",
+        "race": {
+          "season": "autumn",
+          "course": "kyoto",
+          "distance": 2200,
+          "distanceCategory": "medium",
+          "surface": "turf",
+          "turn": "right",
+          "runningStyle": "senko",
+          "weather": "cloudy",
+          "groundCondition": "good",
+          "timeOfDay": "day"
+        },
+        "characterId": "112901",
+        "supportIds": [
+          "30282",
+          "30311",
+          "30275",
+          "30304",
+          "30289",
+          "30305"
+        ],
+        "scenarioChoice": "latest",
+        "scenarioEventChoices": {
+          "seniorRmjChoice": "ramen_yokubari",
+          "seniorSepLinkChoice": "link_fine_motion"
+        },
+        "tierModel": {
+          "names": [
+            "1",
+            "2",
+            "3"
+          ],
+          "assignments": {}
+        }
+      }
+    }
+  ]
+}
