@@ -92,7 +92,7 @@
     </section>
     <section class="usage-rights-note needs-factors" aria-labelledby="usage-license-title">
       <h2 id="usage-license-title">ライセンス</h2>
-      <p>因子の誤検知の確認に、<a href="https://umacapture.com" target="_blank" rel="noopener noreferrer">umacapture</a>様の認識モデルを使用しています。</p>
+      <p>因子の誤検知の確認に、<a href="#" target="_blank" rel="noopener noreferrer">umacapture</a>様の認識モデルを使用しています。</p>
       <p>umacapture　Copyright (c) 2022 umasagashi　<a href="/licenses/umacapture/LICENSE.txt" target="_blank" rel="noopener">MIT License</a></p>
     </section>
     <section class="usage-feedback" aria-labelledby="usage-feedback-title">
